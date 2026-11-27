@@ -178,6 +178,41 @@
           "最初の公開版。"
         ]
       ]
+    },
+    {
+      "slug": "hardwest2",
+      "steamAppId": 1282410,
+      "title": "ハードウエスト2",
+      "original": "Hard West 2（Steam版）",
+      "genre": "超常の西部劇ターン制タクティクス",
+      "status": "public",
+      "summary": "悪魔と死者がうろつく西部を、ならず者の一味で駆けるターン制タクティクス。会話・クエスト・スキルなど約7,700項目を日本語化。BepInEx などの MOD は不要。",
+      "about": "列車強盗の最中に悪魔に魂を奪われた無法者たちが、取り戻すために荒野を旅するターン制タクティクスです。exe を実行すると、手元のゲームの文章データの「简体中文」の欄を日本語に書き換えます。日本語の字はゲームに入っている中国語用フォントで表示されるので、他の MOD は不要です。AI 翻訳をもとに、人名・地名は用語集でそろえています。",
+      "download": "https://github.com/tomo9878/hardwest2-ja/releases/latest",
+      "issues": "https://github.com/tomo9878/hardwest2-ja/issues",
+      "requires": "Steam版（1.0.2.2 で確認）",
+      "install": [
+        "上のボタンから <code>HardWest2_JA.zip</code> をダウンロードし、右クリック →「すべて展開」します（ZIP を開いたまま実行すると失敗します）。",
+        "ゲームを終了しておきます。",
+        "<code>HardWest2_JA</code> フォルダの <code>HardWest2_JA.exe</code> をダブルクリックします（数十秒）。",
+        "「完了しました」と出たら Enter で閉じ、ゲームを起動して設定の「テキスト言語」で <b>日本語</b> を選びます（简体中文の枠を置き換えています）。"
+      ],
+      "uninstall": [
+        "ゲームを終了して、<code>HardWest2_JA</code> フォルダの <code>restore.cmd</code> をダブルクリックします。",
+        "戻せないときは Steam の「ゲームファイルの整合性を確認」で元に戻ります。"
+      ],
+      "notes": [
+        "署名のない exe なので「WindowsによってPCが保護されました」と出ます。「詳細情報」→「実行」で起動できます。",
+        "元のファイルを <code>resources.assets.jabak</code> としてゲームのフォルダに残します（約270MB）。",
+        "BepInEx・XUnity.AutoTranslator など他の MOD を入れている場合は外してください。",
+        "ゲームが更新されたら exe を実行し直してください。英文が変わった所・増えた所は英語のまま出ます。"
+      ],
+      "changelog": [
+        [
+          "2026-11-27",
+          "v1: 最初の版。"
+        ]
+      ]
     }
   ]
 }
