@@ -83,7 +83,7 @@
       "about": "第二次大戦の戦車長となり、乗員に命令を出しながら一戦ずつ生き延びていくキャンペーンを遊ぶゲームです。画面に文字を出す直前に英語を日本語へ置き換える方式で、ゲームのソースやセーブは書き換えません。日本語の文字はゲームのフォント画像と Windows の MS ゴシックからその場で作ります。",
       "download": "https://github.com/tomo9878/armcom2-ja/releases/latest",
       "issues": "https://github.com/tomo9878/armcom2-ja/issues",
-      "requires": "Steam版 v1.3.8 で確認",
+      "requires": "Steam版 v1.3.8・v1.3.9 で確認（ゲームが更新されたら exe を実行し直してください）",
       "install": [
         "上のボタンから <code>ArmCom2_JA_&lt;日付&gt;.zip</code> をダウンロードし、すべて展開します（場所はどこでもかまいません）。",
         "ゲームを終了した状態で <code>ArmCom2_JA.exe</code> をダブルクリックします。ゲームのフォルダは Steam の設定から自動で探します。",
