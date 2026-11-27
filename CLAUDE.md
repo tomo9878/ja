@@ -49,3 +49,4 @@
 - 2026-11-27 Armoured Commander II のスクショ4枚を追加（表紙はバナーのまま）。11/16 のゲーム更新（v1.3.9）で日本語化が外れていたので 11/08 版パッチを再実行→v1.3.9 でも日本語表示を確認。対応版の表記を更新。
 - 2026-11-27 City of Gangsters（slug cog）を追加。配布は既存の公開リポジトリ tomo9878/city_of_gangser_japanese_translate（ローカル D:\Games\CoG_JA_release）。
   ゲーム内の新しい jp.txt（3/3 版、未公開だった）でリポジトリを更新し README を書き直し、Release v2026.11.27 に CityOfGangsters_JA.zip を添付（ゲームの訳とバイト一致を確認）。表紙・スクショはまだ。
+- 2026-11-27 City of Gangsters のスクショ4枚と表紙（タイトル画面）を追加。対応版 1.4.4 を明記。

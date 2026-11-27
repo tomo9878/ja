@@ -150,7 +150,7 @@
       "about": "1920年代、禁酒法下のアメリカの町で、密造酒の製造・密輸・違法酒場の経営や他のファミリーとの抗争を通じて組織を大きくしていくゲームです。ゲームが言語の追加に対応しているので、訳ファイル3つを所定のフォルダに置くだけで日本語を選べます。ゲームのファイルは書き換えません。AI 翻訳をもとに手直ししたものです。",
       "download": "https://github.com/tomo9878/city_of_gangser_japanese_translate/releases/latest",
       "issues": "https://github.com/tomo9878/city_of_gangser_japanese_translate/issues",
-      "requires": "Steam版",
+      "requires": "Steam版（1.4.4 で確認）",
       "install": [
         "上のボタンから <code>CityOfGangsters_JA.zip</code> をダウンロードし、右クリック →「すべて展開」します。",
         "ゲームを終了した状態で、中の <code>jp.txt</code>・<code>jp2.txt</code>・<code>jptut.txt</code> を、ゲームのフォルダの <code>CoG_Data\\StreamingAssets\\Loc</code> にコピーします（Steam でゲームを右クリック →「管理」→「ローカルファイルを閲覧」で開けます）。",
