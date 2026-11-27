@@ -43,3 +43,4 @@
 - 2026-11-27 Armoured Commander II を追加（armcom2-ja の README から作成、サムネはユーザー提供のヘッダー画像）。build.mjs に coverPosition を追加。
 - 2026-11-27 スクショ取り込み import_shots.py を追加（TTS の既存スクショで動作確認）。3作品ともまだスクショ0枚 → ユーザーが F12 で撮るのを待つ。
 - 2026-11-27 News Tower（ニュースタワー、slug newstower）を追加（5d08e21）。配布は tomo9878/newstower-ja の Releases。表紙画像・スクショはまだ。
+- 2026-11-27 News Tower のスクショ7枚（ユーザーが F12 で撮影、重複1枚は削除）と表紙（タイトル画面）を追加。
