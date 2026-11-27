@@ -17,7 +17,8 @@
 
 ## スクリーンショット
 1. ユーザーがゲーム中に **F12**（Steam のスクショ）で撮る。日本語が映っている場面（タイトル・メニュー・会話・用語集など）を数枚
-2. `python import_shots.py`（作品名を付ければその作品だけ）→ Steam の `userdata\<ID>ǰemote\<steamAppId>\screenshots` から
+2. `python import_shots.py`（作品名を付ければその作品だけ）→ Steam の `userdata\<ID>ǰ
+emote\<steamAppId>\screenshots` から
    新しいものだけ `assets/<slug>/shots/NN_.jpg` に縮小コピー（横1280px、取り込み済みは `.imported` に記録）
 3. Claude が画像を見て「03_戦車の中.jpg」のように説明を付けて改名、要らないものは消す（消しても .imported に残るので再取込されない）
 4. 一覧のサムネにしたい1枚は `assets/<slug>/cover.jpg` としてコピー
