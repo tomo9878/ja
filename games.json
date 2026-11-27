@@ -105,6 +105,41 @@
       "changelog": [
         ["2026-11-08", "最初の版を公開。"]
       ]
+    },
+    {
+      "slug": "newstower",
+      "steamAppId": 1649950,
+      "title": "ニュースタワー",
+      "original": "News Tower（Steam版）",
+      "genre": "1930年代の新聞社経営シミュレーション",
+      "status": "public",
+      "summary": "1930年代ニューヨークで新聞社のビルを建てて経営するゲーム。画面・チュートリアル・クエストに加えて、ニュース記事 約2万3千文まで全部日本語化。BepInEx などの MOD は不要。",
+      "about": "記者を雇って事件を取材させ、紙面を組んで新聞を売り、ビルを上へ伸ばしていく経営シミュレーションです。exe を実行すると、手元のゲームの「簡体字中国語」の文字列表を日本語に書き換え、ゲームに入っている中国語フォントで仮名も出せるようにします。画面まわりは AI 翻訳を手直ししたもの、ニュース記事はローカルの翻訳 AI（PLaMo 3 Translate）による機械翻訳です。",
+      "download": "https://github.com/tomo9878/newstower-ja/releases/latest",
+      "issues": "https://github.com/tomo9878/newstower-ja/issues",
+      "requires": "Steam版（1.2.11 で確認）",
+      "install": [
+        "上のボタンから <code>NewsTower_JA.zip</code> をダウンロードし、右クリック →「すべて展開」します（ZIP を開いたまま実行すると失敗します）。",
+        "ゲームを終了しておきます。",
+        "<code>NewsTower_JA</code> フォルダの <code>NewsTower_JA.exe</code> をダブルクリックします（1分ほど）。",
+        "「完了しました」と出たら Enter で閉じ、ゲームを起動して設定の言語で <b>日本語 (ja)</b> を選びます（簡体字中国語の枠を置き換えています）。"
+      ],
+      "uninstall": [
+        "ゲームを終了して、<code>NewsTower_JA</code> フォルダの <code>restore.cmd</code> をダブルクリックします。",
+        "戻せないときは Steam の「ゲームファイルの整合性を確認」で元に戻ります。"
+      ],
+      "notes": [
+        "署名のない exe なので「WindowsによってPCが保護されました」と出ます。「詳細情報」→「実行」で起動できます。",
+        "元のファイルを <code>.jabak</code> としてゲームのフォルダに残します（約75MB）。",
+        "BepInEx・XUnity.AutoTranslator など他の MOD を入れている場合は外してください。表示が重なることがあります。",
+        "ゲームが更新されたら exe を実行し直してください。英文が変わった所・増えた所は英語のまま出ます。"
+      ],
+      "changelog": [
+        [
+          "2026-11-27",
+          "v1: 最初の版。"
+        ]
+      ]
     }
   ]
 }
