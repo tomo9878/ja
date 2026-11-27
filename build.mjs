@@ -1,0 +1,100 @@
+// games.json → docs/（GitHub Pages でそのまま公開できる静的サイト）
+// 使い方: node build.mjs
+import fs from "node:fs";
+import path from "node:path";
+
+const root = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1"));
+const data = JSON.parse(fs.readFileSync(path.join(root, "games.json"), "utf8"));
+const out = path.join(root, "docs");
+fs.mkdirSync(out, { recursive: true });
+fs.copyFileSync(path.join(root, "style.css"), path.join(out, "style.css"));
+
+const STATUS = {
+  public: ["公開中", "s-public"],
+  wip: ["作業中", "s-wip"],
+  private: ["個人用", "s-private"],
+};
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const badge = (st) => `<span class="badge ${STATUS[st][1]}">${STATUS[st][0]}</span>`;
+
+// 画像: assets/<slug>/cover.png があれば使う。スクショは assets/<slug>/shots/*.png（ファイル名=説明）
+function images(g) {
+  const dir = path.join(root, "assets", g.slug);
+  if (!fs.existsSync(dir)) return { cover: null, shots: [] };
+  const dst = path.join(out, g.slug, "img");
+  fs.mkdirSync(dst, { recursive: true });
+  let cover = null;
+  for (const f of fs.readdirSync(dir)) {
+    if (/^cover\.(png|jpe?g|webp)$/i.test(f)) { fs.copyFileSync(path.join(dir, f), path.join(dst, f)); cover = f; }
+  }
+  const shotsDir = path.join(dir, "shots");
+  const shots = fs.existsSync(shotsDir)
+    ? fs.readdirSync(shotsDir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f)).sort().map((f) => {
+        fs.copyFileSync(path.join(shotsDir, f), path.join(dst, f));
+        return { file: f, caption: f.replace(/^\d+[_-]?/, "").replace(/\.[^.]+$/, "") };
+      })
+    : [];
+  return { cover, shots };
+}
+
+const page = (title, body, depth) => `<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<link rel="stylesheet" href="${depth ? "../" : ""}style.css">
+</head>
+<body>
+<header class="top"><a href="${depth ? "../" : "./"}">${esc(data.site.title)}</a></header>
+<main>
+${body}
+</main>
+<footer>${esc(data.site.disclaimer)}</footer>
+</body>
+</html>
+`;
+
+const cards = [];
+for (const g of data.games) {
+  const img = images(g);
+  g._img = img;
+  const thumb = img.cover
+    ? `<img src="${g.slug}/img/${img.cover}" alt="">`
+    : `<div class="ph">${esc(g.original.split(/[（(:：]/)[0])}</div>`;
+  cards.push(`<a class="card" href="${g.slug}/">
+  <div class="thumb">${thumb}</div>
+  <div class="body">${badge(g.status)}<span class="genre">${esc(g.genre)}</span>
+    <h3>${esc(g.title)}</h3><p class="orig">${esc(g.original)}</p><p>${esc(g.summary)}</p></div>
+</a>`);
+
+  const list = (items, tag = "ul") => `<${tag}>${items.map((i) => `<li>${i}</li>`).join("")}</${tag}>`;
+  let body = `<div class="hero">${badge(g.status)}<h1>${esc(g.title)}</h1><p class="orig">${esc(g.original)}</p>
+<p>${esc(g.summary)}</p>`;
+  if (g.download) body += `<a class="dl" href="${g.download}">ダウンロード（GitHub）</a>`;
+  else if (g.status === "wip") body += `<p class="note">まだ配布していません。進み具合だけ載せています。</p>`;
+  else body += `<p class="note">自分用のため配布していません。</p>`;
+  if (g.requires) body += `<p class="req">対応: ${esc(g.requires)}</p>`;
+  body += `</div>`;
+  body += `<section><h2>どんなゲーム？</h2><p>${esc(g.about)}</p></section>`;
+  if (img.shots.length) body += `<section><h2>画面</h2><div class="shots">${img.shots.map((s) =>
+    `<figure><a href="img/${s.file}"><img src="img/${s.file}" alt="${esc(s.caption)}" loading="lazy"></a><figcaption>${esc(s.caption)}</figcaption></figure>`).join("")}</div></section>`;
+  if (g.install) body += `<section><h2>入れ方</h2>${list(g.install, "ol")}</section>`;
+  if (g.uninstall) body += `<section><h2>外し方</h2>${list(g.uninstall)}</section>`;
+  if (g.notes) body += `<section><h2>注意</h2>${list(g.notes)}</section>`;
+  if (g.changelog) body += `<section><h2>更新履歴</h2><dl class="log">${g.changelog.map(([d, t]) => `<dt>${d}</dt><dd>${t}</dd>`).join("")}</dl></section>`;
+  if (g.status === "public" && data.site.issues)
+    body += `<section><h2>誤訳の報告</h2><p><a href="${g.issues || data.site.issues}">GitHub の Issues</a> へどうぞ。</p></section>`;
+  fs.mkdirSync(path.join(out, g.slug), { recursive: true });
+  fs.writeFileSync(path.join(out, g.slug, "index.html"), page(`${g.title} 日本語化`, body, 1));
+}
+
+const groups = [["public", "配布中"], ["wip", "作業中"], ["private", "個人用"]];
+let idx = `<div class="intro"><h1>${esc(data.site.title)}</h1><p>${esc(data.site.lead)}</p></div>`;
+for (const [st, label] of groups) {
+  const gs = data.games.filter((g) => g.status === st);
+  if (!gs.length) continue;
+  idx += `<h2>${label}</h2><div class="grid">${cards.filter((_, i) => data.games[i].status === st).join("\n")}</div>`;
+}
+fs.writeFileSync(path.join(out, "index.html"), page(data.site.title, idx, 0));
+console.log(`docs/ に ${data.games.length} 作品を出力しました`);
