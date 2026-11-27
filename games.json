@@ -138,6 +138,45 @@
         ["2026-11-27", "v2: 呼びかけの「Publisher」の訳を「発行人」にそろえた。"],
         ["2026-11-27", "v1: 最初の版。"]
       ]
+    },
+    {
+      "slug": "cog",
+      "steamAppId": 1386780,
+      "title": "シティ・オブ・ギャングスターズ",
+      "original": "City of Gangsters（Steam版）",
+      "genre": "禁酒法時代のギャング経営シミュレーション",
+      "status": "public",
+      "summary": "禁酒法時代のアメリカで、密造酒と裏稼業の組織を育てる経営シミュレーション。約1万1千項目を日本語化。訳ファイルを置くだけで、ゲームの設定に「日本語」が増える。",
+      "about": "1920年代、禁酒法下のアメリカの町で、密造酒の製造・密輸・違法酒場の経営や他のファミリーとの抗争を通じて組織を大きくしていくゲームです。ゲームが言語の追加に対応しているので、訳ファイル3つを所定のフォルダに置くだけで日本語を選べます。ゲームのファイルは書き換えません。AI 翻訳をもとに手直ししたものです。",
+      "download": "https://github.com/tomo9878/city_of_gangser_japanese_translate/releases/latest",
+      "issues": "https://github.com/tomo9878/city_of_gangser_japanese_translate/issues",
+      "requires": "Steam版",
+      "install": [
+        "上のボタンから <code>CityOfGangsters_JA.zip</code> をダウンロードし、右クリック →「すべて展開」します。",
+        "ゲームを終了した状態で、中の <code>jp.txt</code>・<code>jp2.txt</code>・<code>jptut.txt</code> を、ゲームのフォルダの <code>CoG_Data\\StreamingAssets\\Loc</code> にコピーします（Steam でゲームを右クリック →「管理」→「ローカルファイルを閲覧」で開けます）。",
+        "ゲームを起動し、設定の言語で <b>日本語</b> を選びます。"
+      ],
+      "uninstall": [
+        "ゲームの言語を English に戻します。ファイルも消すときは <code>Loc</code> フォルダの <code>jp.txt</code>・<code>jp2.txt</code>・<code>jptut.txt</code> を削除します。"
+      ],
+      "notes": [
+        "ゲームが更新されても訳ファイルは消えませんが、増えた文章は英語のまま出ます。",
+        "数値や記号だけの項目は英語と同じです。"
+      ],
+      "changelog": [
+        [
+          "2026-11-27",
+          "訳を見直した版に更新（訳のある項目 約10,400→約11,300）。Releases に ZIP を添付。"
+        ],
+        [
+          "2026-03-01",
+          "AI 翻訳に変更。"
+        ],
+        [
+          "2022-06-19",
+          "最初の公開版。"
+        ]
+      ]
     }
   ]
 }
