@@ -1,0 +1,33 @@
+# PCゲーム日本語化ノート（日本語化の配布まとめサイト）
+
+自分の非公式日本語化パッチを紹介・配布する静的サイト。https://higesho.github.io/ja/ を参考にした（見た目・文章は独自）。
+
+- 公開: https://tomo9878.github.io/ja/
+- リポジトリ: https://github.com/tomo9878/ja（public、main ブランチの `/docs` を GitHub Pages で公開）
+- 作業フォルダ: `D:\Games\JA_Site`（git の safe.directory に登録済み）
+
+## 構成
+- `games.json` … サイト名・導入文・免責文と、作品ごとの情報。**内容の修正はここだけ**。
+  - 作品の項目: slug / title / original / genre / status（public=配布中・wip=作業中・private=個人用）/ summary / about /
+    download / issues（無ければ site.issues）/ requires / install[] / uninstall[] / notes[] / changelog[[日付, 文]]
+  - install などの文は HTML をそのまま使える（`<code>` `<b>`）。summary・about は文字のまま（エスケープされる）。
+- `build.mjs` … games.json → `docs/`（一覧 index.html と `<slug>/index.html`）。依存なし（Node だけ）。
+- `style.css` … ビルド時に docs/ へコピー。ダークモード対応。
+- `assets/<slug>/cover.png` … 一覧のサムネ（無ければ英題の仮絵）。`assets/<slug>/shots/01_説明.png` … 画面（ファイル名がキャプション）。
+
+## 更新手順
+1. games.json（と画像）を直す
+2. `node build.mjs`（作品を消したときは `docs/<slug>/` も手で消す）
+3. 手元で確認するなら `docs` で `python -m http.server 8765` → http://127.0.0.1:8765/
+4. commit・push → Pages が1分ほどで自動更新
+
+## 方針（ユーザー決定）
+- 載せるのは**配布済みの作品だけ**。作業中・個人用（WitE2・Wasteland 3・News Tower・TTS・Queller など）は載せない。
+- 各作品の内容は、その作品の配布リポジトリの README を元に書く（入れ方・外し方・注意・更新履歴）。
+  - フロストヘイヴン: tomo9878/frosthaven_japanese（README は `C:\Users\tomoj\OneDrive\Documents\frosthaven_japanese2`）
+  - Mr. President: tomo9878/MrPresident_JA-release（`D:\Games\MrPresident_JA_release`）。開発元の「共有可・非公認」の回答と、問い合わせ禁止の注意は必ず載せる。
+- 新しい版を出したら、ここの changelog も更新する。
+
+## 進捗ログ
+- 2026-11-27 作成・公開（b4a52f1）。掲載はフロストヘイヴンと Mr. President。表示確認済み。
+  次: スクリーンショット追加（未）。
