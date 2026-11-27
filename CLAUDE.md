@@ -52,3 +52,5 @@
   ゲーム内の新しい jp.txt（3/3 版、未公開だった）でリポジトリを更新し README を書き直し、Release v2026.11.27 に CityOfGangsters_JA.zip を添付（ゲームの訳とバイト一致を確認）。表紙・スクショはまだ。
 - 2026-11-27 City of Gangsters のスクショ4枚と表紙（タイトル画面）を追加。対応版 1.4.4 を明記。
 - 2026-11-27 Hard West 2（slug hardwest2）を追加。配布は tomo9878/hardwest2-ja（ローカル D:\Games\HW2_JA_release、作業は D:\Games\HW2_JA）。スクショ5枚・表紙（タイトル画面）も。
+- 2026-11-27 SGS Taipings（slug taipings）を追加。配布は tomo9878/taipings-ja（作業 D:\Games\Taipings_JA、公開用 D:\Games\Taipings_JA_release）。
+  スクショ5枚＋表紙。シナリオ日本語化を入れる前（英語）のスクショ3枚は使わなかった。
