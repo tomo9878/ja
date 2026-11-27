@@ -30,7 +30,8 @@
 4. commit・push → Pages が1分ほどで自動更新
 
 ## 方針（ユーザー決定）
-- 載せるのは**配布済みの作品だけ**。作業中・個人用（WitE2・Wasteland 3・News Tower・TTS・Queller など）は載せない。
+- 載せるのは**配布済みの作品だけ**。作業中・個人用（WitE2・TTS・Queller など）は載せない。
+- **他の人がすでに日本語化を出しているゲーム（Pathfinder: WotR・Wasteland 3）は、配布もサイト掲載もしない**（張り合っているように見えるのを避けたい。2026-11-27 ユーザー決定）。新しく配布を考えるときも、先に既存の日本語化がないか確かめる。
 - 各作品の内容は、その作品の配布リポジトリの README を元に書く（入れ方・外し方・注意・更新履歴）。
   - フロストヘイヴン: tomo9878/frosthaven_japanese（README は `C:\Users\tomoj\OneDrive\Documents\frosthaven_japanese2`）
   - Mr. President: tomo9878/MrPresident_JA-release（`D:\Games\MrPresident_JA_release`）。開発元の「共有可・非公認」の回答と、問い合わせ禁止の注意は必ず載せる。
