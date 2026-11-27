@@ -13,7 +13,7 @@
   - install などの文は HTML をそのまま使える（`<code>` `<b>`）。summary・about は文字のまま（エスケープされる）。
 - `build.mjs` … games.json → `docs/`（一覧 index.html と `<slug>/index.html`）。依存なし（Node だけ）。
 - `style.css` … ビルド時に docs/ へコピー。ダークモード対応。
-- `assets/<slug>/cover.png` … 一覧のサムネ（無ければ英題の仮絵）。`assets/<slug>/shots/01_説明.png` … 画面（ファイル名がキャプション）。
+- `assets/<slug>/cover.png` … 一覧のサムネ（無ければ英題の仮絵。16:9 に切り抜くので、横長バナーは games.json の coverPosition で寄せる。例 "left center"）。`assets/<slug>/shots/01_説明.png` … 画面（ファイル名がキャプション）。
 
 ## 更新手順
 1. games.json（と画像）を直す
@@ -26,8 +26,10 @@
 - 各作品の内容は、その作品の配布リポジトリの README を元に書く（入れ方・外し方・注意・更新履歴）。
   - フロストヘイヴン: tomo9878/frosthaven_japanese（README は `C:\Users\tomoj\OneDrive\Documents\frosthaven_japanese2`）
   - Mr. President: tomo9878/MrPresident_JA-release（`D:\Games\MrPresident_JA_release`）。開発元の「共有可・非公認」の回答と、問い合わせ禁止の注意は必ず載せる。
+  - Armoured Commander II: tomo9878/armcom2-ja（README は GitHub 上。ローカルの作業フォルダは未確認）。フォントサイズ16x16の注意と GPL v3 の記載は必ず載せる。
 - 新しい版を出したら、ここの changelog も更新する。
 
 ## 進捗ログ
 - 2026-11-27 作成・公開（b4a52f1）。掲載はフロストヘイヴンと Mr. President。表示確認済み。
   次: スクリーンショット追加（未）。
+- 2026-11-27 Armoured Commander II を追加（armcom2-ja の README から作成、サムネはユーザー提供のヘッダー画像）。build.mjs に coverPosition を追加。

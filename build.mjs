@@ -60,7 +60,7 @@ for (const g of data.games) {
   const img = images(g);
   g._img = img;
   const thumb = img.cover
-    ? `<img src="${g.slug}/img/${img.cover}" alt="">`
+    ? `<img src="${g.slug}/img/${img.cover}" alt=""${g.coverPosition ? ` style="object-position:${g.coverPosition}"` : ""}>`
     : `<div class="ph">${esc(g.original.split(/[（(:：]/)[0])}</div>`;
   cards.push(`<a class="card" href="${g.slug}/">
   <div class="thumb">${thumb}</div>
