@@ -8,6 +8,7 @@
   "games": [
     {
       "slug": "frosthaven",
+      "steamAppId": 2347080,
       "title": "フロストヘイヴン",
       "original": "Frosthaven（Steam版）",
       "genre": "協力型ダンジョン探索・カードバトル",
@@ -39,6 +40,7 @@
     },
     {
       "slug": "mrpresident",
+      "steamAppId": 3333670,
       "title": "ミスター・プレジデント",
       "original": "Mr. President: The American Presidency, 2001-2020（Steam版）",
       "genre": "大統領シミュレーション",
@@ -71,6 +73,7 @@
     },
     {
       "slug": "armcom2",
+      "steamAppId": 1292020,
       "title": "アーマード・コマンダーII",
       "original": "Armoured Commander II（Steam版）",
       "genre": "第二次大戦の戦車長ローグライク",
