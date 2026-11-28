@@ -2,6 +2,8 @@
 // 使い方: node build.mjs
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
+const ver = (f) => crypto.createHash("md5").update(fs.readFileSync(path.join(root, f))).digest("hex").slice(0, 8);
 
 const root = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1"));
 const data = JSON.parse(fs.readFileSync(path.join(root, "games.json"), "utf8"));
@@ -44,7 +46,7 @@ const page = (title, body, depth) => `<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
-<link rel="stylesheet" href="${depth ? "../" : ""}style.css">
+<link rel="stylesheet" href="${depth ? "../" : ""}style.css?v=${ver("style.css")}">
 </head>
 <body>
 <header class="top"><a href="${depth ? "../" : "./"}">${esc(data.site.title)}</a></header>
@@ -52,7 +54,7 @@ const page = (title, body, depth) => `<!doctype html>
 ${body}
 </main>
 <footer>${esc(data.site.disclaimer)}</footer>
-${depth ? `<script src="../lightbox.js"></script>` : ""}
+${depth ? `<script src="../lightbox.js?v=${ver("lightbox.js")}"></script>` : ""}
 </body>
 </html>
 `;
