@@ -8,6 +8,7 @@ const data = JSON.parse(fs.readFileSync(path.join(root, "games.json"), "utf8"));
 const out = path.join(root, "docs");
 fs.mkdirSync(out, { recursive: true });
 fs.copyFileSync(path.join(root, "style.css"), path.join(out, "style.css"));
+fs.copyFileSync(path.join(root, "lightbox.js"), path.join(out, "lightbox.js"));
 
 const STATUS = {
   public: ["公開中", "s-public"],
@@ -51,6 +52,7 @@ const page = (title, body, depth) => `<!doctype html>
 ${body}
 </main>
 <footer>${esc(data.site.disclaimer)}</footer>
+${depth ? `<script src="../lightbox.js"></script>` : ""}
 </body>
 </html>
 `;
