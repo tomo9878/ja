@@ -55,3 +55,4 @@
 - 2026-11-27 SGS Taipings（slug taipings）を追加。配布は tomo9878/taipings-ja（作業 D:\Games\Taipings_JA、公開用 D:\Games\Taipings_JA_release）。
   スクショ5枚＋表紙。シナリオ日本語化を入れる前（英語）のスクショ3枚は使わなかった。
 - 2026-11-28 スクショをクリックで拡大・左右で切り替え（lightbox.js、build.mjs が docs/ へコピーし各作品ページで読み込む）。← → キー・スワイプ・ボタン、Esc／背景クリックで閉じる。087711f。
+- 2026-12-01 8作品目 Football Coach: College Dynasty（slug fccd、配布 tomo9878/football-coach-ja）を掲載。スクショ5枚（11/28撮影分。ブースター画面の1枚は旧辞書で英語が混じるので外した）・表紙はダッシュボード。
