@@ -90,6 +90,19 @@ for (const g of data.games) {
   if (g.status === "public" && data.site.issues)
     body += `<section><h2>誤訳の報告</h2><p><a href="${g.issues || data.site.issues}">GitHub の Issues</a> へどうぞ。</p></section>`;
   fs.mkdirSync(path.join(out, g.slug), { recursive: true });
+  // 読みもの: assets/<slug>/pages/<file>。本文だけのものはサイトの枠で包み、完全な HTML（<!DOCTYPE）はそのまま置いて戻りリンクだけ足す
+  if (g.pages) {
+    body = body.replace(`<section><h2>入れ方</h2>`, `<section><h2>読みもの</h2><ul class="more">${g.pages.map((pg) =>
+      `<li><a href="${pg.file}"><b>${esc(pg.title)}</b></a>：${esc(pg.desc)}</li>`).join("")}</ul></section><section><h2>入れ方</h2>`);
+    for (const pg of g.pages) {
+      const src = fs.readFileSync(path.join(root, "assets", g.slug, "pages", pg.file), "utf8");
+      const html = /^\s*<!doctype/i.test(src)
+        ? src.replace(/<head>/i, `<head><meta name="viewport" content="width=device-width, initial-scale=1">`)
+             .replace(/<body>/i, `<body><div style="padding:8px 16px;font-size:14px;background:#24221f"><a href="./" style="color:#f2efe8">← ${esc(g.title)} 日本語化（${esc(data.site.title)}）</a></div>`)
+        : page(`${pg.title}｜${g.title}`, src, 1);
+      fs.writeFileSync(path.join(out, g.slug, pg.file), html);
+    }
+  }
   fs.writeFileSync(path.join(out, g.slug, "index.html"), page(`${g.title} 日本語化`, body, 1));
 }
 

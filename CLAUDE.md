@@ -56,3 +56,6 @@
   スクショ5枚＋表紙。シナリオ日本語化を入れる前（英語）のスクショ3枚は使わなかった。
 - 2026-11-28 スクショをクリックで拡大・左右で切り替え（lightbox.js、build.mjs が docs/ へコピーし各作品ページで読み込む）。← → キー・スワイプ・ボタン、Esc／背景クリックで閉じる。087711f。
 - 2026-12-01 8作品目 Football Coach: College Dynasty（slug fccd、配布 tomo9878/football-coach-ja）を掲載。スクショ5枚（11/28撮影分。ブースター画面の1枚は旧辞書で英語が混じるので外した）・表紙はダッシュボード。
+- 2026-12-01 作品ごとの「読みもの」ページに対応（games.json の pages: [{file,title,desc}]、本文は assets/<slug>/pages/。本文だけならサイトの枠で包み、<!DOCTYPE で始まる完全な HTML はそのまま置いて戻りリンクと viewport だけ足す）。
+  FCCD に3本: ncaa.html（カレッジフットボール入門。NCAA・ディビジョン・カンファレンス・ボウル/CFP・リクルートと試合の関係・ゲームと現実の違い・用語集。2026-12 時点で調べた制度）、
+  aar.html / almanac.html（ユーザーの Ole Miss AAR と年鑑。元は D:\Games\FC_JA\guide\OleMiss_AAR.html / OleMiss_年鑑.html。更新したらコピーし直して build）。
