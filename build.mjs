@@ -25,6 +25,7 @@ function images(g) {
   const dir = path.join(root, "assets", g.slug);
   if (!fs.existsSync(dir)) return { cover: null, shots: [] };
   const dst = path.join(out, g.slug, "img");
+  fs.rmSync(dst, { recursive: true, force: true }); // 消したスクショが残らないように作り直す
   fs.mkdirSync(dst, { recursive: true });
   let cover = null;
   for (const f of fs.readdirSync(dir)) {
@@ -102,6 +103,9 @@ for (const g of data.games) {
         : page(`${pg.title}｜${g.title}`, src, 1);
       fs.writeFileSync(path.join(out, g.slug, pg.file), html);
     }
+    // 読みもの専用の画像: assets/<slug>/pages/img/* → docs/<slug>/img/
+    const pimg = path.join(root, "assets", g.slug, "pages", "img");
+    if (fs.existsSync(pimg)) for (const f of fs.readdirSync(pimg)) fs.copyFileSync(path.join(pimg, f), path.join(out, g.slug, "img", f));
   }
   fs.writeFileSync(path.join(out, g.slug, "index.html"), page(`${g.title} 日本語化`, body, 1));
 }
