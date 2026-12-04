@@ -325,6 +325,44 @@
           "desc": "セーブデータから自動で作った、2025〜2040年の成績・全試合・表彰・ドラフト・歴代記録。"
         }
       ]
+    },
+    {
+      "slug": "gloomhaven",
+      "steamAppId": 780290,
+      "title": "グルームヘイヴン",
+      "original": "Gloomhaven（デジタル版・Steam）",
+      "genre": "カードで戦うダンジョン攻略（ボードゲームのデジタル版）",
+      "status": "public",
+      "summary": "名作ボードゲームのデジタル版。Steam ワークショップの日本語化MOD「japanese2」と、ゲームに日本語フォントを足す exe の組み合わせで、メニュー・カード・シナリオ・イベント文まで日本語で遊べます。",
+      "about": "傭兵たちが能力カードを2枚ずつ選んで戦う、戦術ダンジョン攻略ゲームです。日本語の文章はゲーム公式の言語MOD機能で読み込む「japanese2」（ワークショップ）で、英語の原文からローカルの翻訳 AI（PLaMo 3 Translate）で訳し、メニューやカードの用語を手直ししています。DLC「獅子のあぎと」・ソロシナリオの文も含みます。ゲームには日本語の文字が入っていないので、付属の exe でゲームのデータに日本語フォント（BIZ UDPゴシック）を1つ足します。XUnity などの常駐MODは使いません。",
+      "download": "https://github.com/tomo9878/gloomhaven-ja/releases/latest",
+      "issues": "https://github.com/tomo9878/gloomhaven-ja/issues",
+      "requires": "Steam版（2026-12 時点の版で確認）",
+      "install": [
+        "Steam ワークショップの日本語化MOD <a href=\"https://steamcommunity.com/sharedfiles/filedetails/?id=2799507003\">japanese2</a> を購読します。",
+        "上のボタンから <code>Gloomhaven_JA_Font.zip</code> をダウンロードし、右クリック →「すべて展開」します。",
+        "ゲームを終了しておきます。",
+        "<code>Gloomhaven_JA_Font</code> フォルダの <code>Gloomhaven_JA_Font.exe</code> をダブルクリックします（30秒ほど）。",
+        "「完了しました」と出たら Enter で閉じ、ゲームを起動して <b>Options → Language</b> で <b>nihongo</b> を選びます。"
+      ],
+      "uninstall": [
+        "ゲームを終了して、<code>Gloomhaven_JA_Font</code> フォルダの <code>restore.cmd</code> をダブルクリックします（日本語フォントが外れます）。",
+        "日本語の文章を外すときは、ワークショップの japanese2 の購読を解除します。",
+        "戻せないときは Steam の「ゲームファイルの整合性を確認」で元に戻ります。"
+      ],
+      "notes": [
+        "署名のない exe なので「WindowsによってPCが保護されました」と出ます。「詳細情報」→「実行」で起動できます。",
+        "元のファイルを <code>resources.assets.jafont.bak</code> としてゲームのフォルダに残します（約42MB）。",
+        "以前 XUnity.AutoTranslator（ReiPatcher）を入れていた場合は、それ経由で起動しないでください。表示が重なることがあります。",
+        "ゲームの「Mod ディレクトリの変更」は使わないでください。MOD のフォルダが入れ子に移動して、日本語MOD が見つからなくなることがあります。",
+        "同梱フォント BIZ UDPGothic は SIL Open Font License 1.1 です（ZIP 内の <code>OFL.txt</code>）。"
+      ],
+      "changelog": [
+        [
+          "2026-12-04",
+          "v1: 日本語フォント組み込み exe を公開。ワークショップの japanese2 を英語の原文から全面的に訳し直した版に更新（DLC の文も追加、改行の崩れも修正）。"
+        ]
+      ]
     }
   ]
 }

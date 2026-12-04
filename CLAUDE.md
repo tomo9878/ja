@@ -21,7 +21,7 @@
    新しいものだけ `assets/<slug>/shots/NN_.jpg` に縮小コピー（横1280px、取り込み済みは `.imported` に記録）
 3. Claude が画像を見て「03_戦車の中.jpg」のように説明を付けて改名、要らないものは消す（消しても .imported に残るので再取込されない）
 4. 一覧のサムネにしたい1枚は `assets/<slug>/cover.jpg` としてコピー
-- steamAppId: Frosthaven 2347080 / Mr. President 3333670 / Armoured Commander II 1292020
+- steamAppId: Frosthaven 2347080 / Mr. President 3333670 / Armoured Commander II 1292020 / Gloomhaven 780290
 
 ## 更新手順
 1. games.json（と画像）を直す
@@ -61,3 +61,6 @@
   aar.html / almanac.html（ユーザーの Ole Miss AAR と年鑑。元は D:\Games\FC_JA\guide\OleMiss_AAR.html / OleMiss_年鑑.html。更新したらコピーし直して build）。
 - 2026-12-01 FCCD のスクショを新しい辞書の4枚（マイチーム・オフシーズンの成長・デプスチャート・ランキング、Steam の 2040 プレシーズン）に差し替え、英語が多かった旧01・02を外した（表紙もマイチームに）。
   読みもの専用の画像は assets/<slug>/pages/img/ に置く（build が docs/<slug>/img/ へコピー。ncaa.html の2枚は旧スクショをここへ移した）。build は docs/<slug>/img を毎回作り直すので、消したスクショが残らない。
+- 2026-12-04 9作品目 グルームヘイヴン（slug gloomhaven）を掲載。配布は tomo9878/gloomhaven-ja の Releases（日本語フォント組み込み exe）＋ワークショップの japanese2（文章）。
+  作業は D:\Games\Gloomhaven_JA、公開用は D:\Games\Gloomhaven_JA_release。スクショは Steam に無かったのでユーザーがチャットに貼った画面3枚（戦闘画面を表紙にも）。
+  セーブ一覧の画面は Steam の名前が写っていたので使っていない。
