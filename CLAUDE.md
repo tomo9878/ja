@@ -21,7 +21,7 @@
    新しいものだけ `assets/<slug>/shots/NN_.jpg` に縮小コピー（横1280px、取り込み済みは `.imported` に記録）
 3. Claude が画像を見て「03_戦車の中.jpg」のように説明を付けて改名、要らないものは消す（消しても .imported に残るので再取込されない）
 4. 一覧のサムネにしたい1枚は `assets/<slug>/cover.jpg` としてコピー
-- steamAppId: Frosthaven 2347080 / Mr. President 3333670 / Armoured Commander II 1292020 / Gloomhaven 780290
+- steamAppId: Frosthaven 2347080 / Mr. President 3333670 / Armoured Commander II 1292020 / Gloomhaven 780290 / Urban Strife 710230
 
 ## 更新手順
 1. games.json（と画像）を直す
@@ -64,3 +64,5 @@
 - 2026-12-04 9作品目 グルームヘイヴン（slug gloomhaven）を掲載。配布は tomo9878/gloomhaven-ja の Releases（日本語フォント組み込み exe）＋ワークショップの japanese2（文章）。
   作業は D:\Games\Gloomhaven_JA、公開用は D:\Games\Gloomhaven_JA_release。スクショは Steam に無かったのでユーザーがチャットに貼った画面3枚（戦闘画面を表紙にも）。
   セーブ一覧の画面は Steam の名前が写っていたので使っていない。
+- 2026-12-05 10作品目 アーバンストライフ（slug urbanstrife、steamAppId 710230）を掲載。配布は tomo9878/urbanstrife-ja の Releases（UrbanStrife_JA.zip＝~mods 用 pak＋install/uninstall.cmd）。
+  作業は D:\Games\UrbanStrife_JA、公開用は D:\Games\UrbanStrife_JA_release。スクショ7枚（Steam の F12、似た1枚は削除）・表紙はタイトル画面。既存の日本語化が無いことは確認済み。

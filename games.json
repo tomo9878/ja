@@ -371,6 +371,40 @@
           "v1: 日本語フォント組み込み exe を公開。ワークショップの japanese2 を英語の原文から全面的に訳し直した版に更新（DLC の文も追加、改行の崩れも修正）。"
         ]
       ]
+    },
+    {
+      "slug": "urbanstrife",
+      "steamAppId": 710230,
+      "title": "アーバンストライフ",
+      "original": "Urban Strife（Steam版）",
+      "genre": "終末サバイバル・ターン制タクティクス",
+      "status": "public",
+      "summary": "文明が崩れた街でシェルターを守り、生存者を率いて戦うターン制タクティクス。会話・クエスト・アイテム・画面など約7,400項目を日本語化。pak を ~mods に置くだけで、他の MOD は不要。",
+      "about": "謎の災厄で崩壊した街で、生存者を集めてシェルターを築き、略奪者や教団、怪物と戦うターン制タクティクスです。~mods フォルダに pak を置くと、ゲームの「简体中文」の文章データが日本語の版に差し替わります（ゲーム本体のファイルは書き換えません）。日本語の字はゲームに入っている中国語用フォントで表示されます。人名・地名・アイテム・画面の文は Claude が訳して固定し、会話・説明文はローカルの翻訳 AI（PLaMo）で訳しました。",
+      "download": "https://github.com/tomo9878/urbanstrife-ja/releases/latest",
+      "issues": "https://github.com/tomo9878/urbanstrife-ja/issues",
+      "requires": "Steam版（v1.0.10 で確認）",
+      "install": [
+        "上のボタンから <code>UrbanStrife_JA.zip</code> をダウンロードし、右クリック →「すべて展開」します。",
+        "ゲームを終了しておきます。",
+        "<code>UrbanStrife_JA</code> フォルダの <code>install.cmd</code> をダブルクリックし、「完了しました」と出たらキーを押して閉じます。",
+        "ゲームを起動し、<b>Options → Localization → Language</b> で <b>简体中文</b> を選びます（中国語の枠を日本語に置き換えています）。",
+        "手で入れる場合は <code>zz_UrbanStrife_JA_P.pak</code> を <code>Urban StrifeWindowsNoEditorUSGContentPaks~mods</code> にコピーします（<code>~mods</code> が無ければ作る）。"
+      ],
+      "uninstall": [
+        "ゲームを終了して <code>uninstall.cmd</code> をダブルクリックし（~mods の pak を消すだけ）、言語を English に戻します。"
+      ],
+      "notes": [
+        "銃・弾薬の型番（UAK-47、.45ACP FMJ など）はわざと英語のままです。",
+        "ゲームの更新で増えた文は英語で表示されます。",
+        "漢字は中国語用フォントなので、字の形が少し違うことがあります。"
+      ],
+      "changelog": [
+        [
+          "2026-12-05",
+          "v1: 最初の版。"
+        ]
+      ]
     }
   ]
 }
