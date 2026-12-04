@@ -3,7 +3,14 @@
     "title": "PCゲーム日本語化ノート",
     "lead": "日本語のない PC ゲームを、有志で日本語化して配布しています。どれも非公式です。",
     "issues": "https://github.com/tomo9878/frosthaven_japanese/issues",
-    "disclaimer": "非公式の有志翻訳です。ゲームの権利は各権利者に帰属します。開発元・販売元とは関係ありません。導入は自己責任でお願いします。"
+    "disclaimer": "非公式の有志翻訳です。ゲームの権利は各権利者に帰属します。開発元・販売元とは関係ありません。導入は自己責任でお願いします。",
+    "pages": [
+      {
+        "file": "essay.html",
+        "title": "有志翻訳と AI のこれまで ――「解雇！」から PLaMo まで",
+        "desc": "グーグル翻訳の暗号の時代から、DeepL、PCOT、Claude Code、PLaMo まで。有志翻訳がどう変わってきたかを振り返るエッセーです。"
+      }
+    ]
   },
   "games": [
     {

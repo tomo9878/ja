@@ -66,3 +66,6 @@
   セーブ一覧の画面は Steam の名前が写っていたので使っていない。
 - 2026-12-05 10作品目 アーバンストライフ（slug urbanstrife、steamAppId 710230）を掲載。配布は tomo9878/urbanstrife-ja の Releases（UrbanStrife_JA.zip＝~mods 用 pak＋install/uninstall.cmd）。
   作業は D:\Games\UrbanStrife_JA、公開用は D:\Games\UrbanStrife_JA_release。スクショ7枚（Steam の F12、似た1枚は削除）・表紙はタイトル画面。既存の日本語化が無いことは確認済み。
+- 2026-12-05 エッセー「有志翻訳と AI のこれまで ――『解雇！』から PLaMo まで」（全6章）を公開。ユーザーと章ごとに相談して Claude が執筆。
+  サイト共通の読みもの機能を追加: games.json の site.pages [{file,title,desc}]、本文は assets/_site/<file>（本文だけの HTML）→ docs/<file>、トップの紹介文の下に案内（.feature）。
+  エッセーの事実: PCOT（ぬるっぽ氏、2020公開、2026-11-10 開発終了発表）・PLaMo 3 Translate（2026-11-05 公開）。作品名は Claude Code 以外出さない方針（実例は「とあるゲーム」）。
