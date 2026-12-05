@@ -69,3 +69,4 @@
 - 2026-12-05 エッセー「有志翻訳と AI のこれまで ――『解雇！』から PLaMo まで」（全6章）を公開。ユーザーと章ごとに相談して Claude が執筆。
   サイト共通の読みもの機能を追加: games.json の site.pages [{file,title,desc}]、本文は assets/_site/<file>（本文だけの HTML）→ docs/<file>、トップの紹介文の下に案内（.feature）。
   エッセーの事実: PCOT（ぬるっぽ氏、2020公開、2026-11-10 開発終了発表）・PLaMo 3 Translate（2026-11-05 公開）。作品名は Claude Code 以外出さない方針（実例は「とあるゲーム」）。
+- 2026-12-05 グルームヘイヴンを Epic 版対応に更新（gloomhaven-ja v2: `Epic版日本語化.exe` 追加）。スクショ1枚追加（Epic 版のキャンペーン開始画面、ユーザー提供）。
