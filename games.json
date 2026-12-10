@@ -9,6 +9,12 @@
         "file": "essay.html",
         "title": "有志翻訳と AI のこれまで ――「解雇！」から PLaMo まで",
         "desc": "グーグル翻訳の暗号の時代から、DeepL、PCOT、Claude Code、PLaMo まで。有志翻訳がどう変わってきたかを振り返るエッセーです。"
+      },
+      {
+        "file": "privacy.html",
+        "title": "プライバシーポリシー",
+        "desc": "動画アップロードの道具（YouTube Data API）について",
+        "hidden": true
       }
     ]
   },

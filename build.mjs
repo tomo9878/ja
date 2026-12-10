@@ -112,11 +112,11 @@ for (const g of data.games) {
 
 const groups = [["public", "配布中"], ["wip", "作業中"], ["private", "個人用"]];
 let idx = `<div class="intro"><h1>${esc(data.site.title)}</h1><p>${esc(data.site.lead)}</p></div>`;
-// サイト共通の読みもの: assets/_site/<file>（本文だけ）→ docs/<file>。トップの一番上に案内を出す
+// サイト共通の読みもの: assets/_site/<file>（本文だけ）→ docs/<file>。トップの一番上に案内を出す（hidden: true なら案内を出さない）
 for (const pg of data.site.pages || []) {
   const src = fs.readFileSync(path.join(root, "assets", "_site", pg.file), "utf8");
   fs.writeFileSync(path.join(out, pg.file), page(`${pg.title}｜${data.site.title}`, src, 0));
-  idx += `<a class="feature" href="${pg.file}"><span class="tag">読みもの</span><b>${esc(pg.title)}</b><span>${esc(pg.desc)}</span></a>`;
+  if (!pg.hidden) idx += `<a class="feature" href="${pg.file}"><span class="tag">読みもの</span><b>${esc(pg.title)}</b><span>${esc(pg.desc)}</span></a>`;
 }
 for (const [st, label] of groups) {
   const gs = data.games.filter((g) => g.status === st);
